@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Guia de Carreiras: Relações Internacionais, História, Artes Cênicas e Ciências Sociais | Instituto Rumo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+    :root {
+--soc:#6B2F3C; --soc-lt:#F6EAED; --soc-mid:#DCC0C8;
+--ri:#C2452E; --ri-lt:#FFF0ED; --ri-mid:#FBC9BE;
+--his:#3B503F; --his-lt:#EAEFEB; --his-mid:#C2CFC4;
+--cen:#99601A; --cen-lt:#FFF4E5; --cen-mid:#FDDBAE;
+
+      
+      --rumo-blue:   #3E658E;
+      --rumo-orange: #FD745D;
+      --rumo-cream:  #FDDED5;
+      --rumo-yellow: #FDBB71;
+      --rumo-water:  #91B096;
+      --rumo-bordo:  #6B2F3C;
+      --rumo-green:  #3B503F;
+
+      --bg:      #FDFAF8;
+      --surface: #FFFFFF;
+      --border:  #EDE8E3;
+      --text:    #282828;
+      --muted:   #7A8B99;
+
+      
+
+      
+
+      
+
+      
+      --cmp:     #3E658E;
+      --cmp-lt:  #EEF4FA;
+      --cmp-mid: #C0D4E8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Montserrat', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+
+    
+    header { background: var(--rumo-blue); color: white; padding: 32px 44px 36px; }
+    .hd-logo { margin-bottom: 18px; }
+    .hd-logo svg { height: 54px; width: auto; display: block; }
+    .hd-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; opacity: 0.7; margin-bottom: 10px; }
+    header h1 { font-size: 30px; font-weight: 900; line-height: 1.2; }
+    .hd-accent { font-family: 'Caveat', cursive; font-size: 30px; font-weight: 700; color: var(--rumo-yellow); display: block; margin-top: 6px; line-height: 1; }
+    header .hd-sub { font-size: 13px; opacity: 0.72; margin-top: 12px; max-width: 620px; line-height: 1.6; }
+
+    
+    nav { background: var(--surface); border-bottom: 2px solid var(--border); padding: 0 32px; position: sticky; top: 0; z-index: 100; overflow-x: auto; white-space: nowrap; }
+    .tab-btn { display: inline-block; padding: 15px 18px; font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 700; color: var(--muted); border: none; background: none; cursor: pointer; border-bottom: 3px solid transparent; letter-spacing: 0.3px; transition: all 0.2s; }
+    .tab-btn.cmp.active { color: var(--cmp); border-bottom-color: var(--cmp); }
+    .tab-btn.cri.active { color: var(--cmp); border-bottom-color: var(--cmp); }
+    .tab-btn:hover { opacity: 0.85; }
+
+    
+    .panel { display: none; max-width: 880px; margin: 36px auto; padding: 0 20px 72px; }
+    .panel.active { display: block; }
+
+    
+    .sc { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; margin-bottom: 22px; overflow: hidden; }
+    .sc-head { padding: 17px 24px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid; }
+    .sc-head h2 { font-size: 15px; font-weight: 800; }
+    .sc-icon { font-size: 20px; }
+    .cmp .sc-head { background: var(--cmp-lt); border-color: var(--cmp-mid); }
+    .cmp .sc-head h2 { color: var(--cmp); }
+    .sc-body { padding: 24px; }
+    .sc-body p { font-size: 14px; line-height: 1.7; }
+
+    
+    ul.sl { list-style: none; padding: 0; }
+    ul.sl li { padding: 9px 0 9px 22px; border-bottom: 1px solid var(--border); position: relative; font-size: 14px; line-height: 1.55; }
+    ul.sl li:last-child { border-bottom: none; }
+    ul.sl li::before { content: "→"; position: absolute; left: 0; font-weight: 700; }
+    .cmp ul.sl li::before { color: var(--cmp); }
+
+    
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .tag { border-radius: 20px; padding: 6px 13px; font-size: 12px; font-weight: 700; border: 1px solid; }
+
+    
+    .hbox { border-radius: 8px; padding: 16px 20px; margin: 16px 0 0; font-size: 14px; font-weight: 500; line-height: 1.6; border-left: 4px solid; }
+    .cmp .hbox { background: var(--cmp-lt); border-color: var(--cmp); }
+    .cbox { background: #FFFBEB; border-left: 4px solid #F59E0B; border-radius: 8px; padding: 14px 18px; margin: 10px 0; font-size: 14px; line-height: 1.55; }
+    .cbox strong { color: #92400E; display: block; margin-bottom: 4px; }
+    .note { font-size: 13px; color: var(--muted); font-style: italic; margin-top: 14px; line-height: 1.6; }
+    .accent { font-family: 'Caveat', cursive; font-size: 19px; font-weight: 600; }
+
+    
+    .tech-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+    .tech-card { border-radius: 12px; padding: 18px 16px; border: 1px solid; }
+    .tech-card .tc-icon { font-size: 24px; margin-bottom: 8px; }
+    .tech-card strong { font-size: 12px; display: block; margin-bottom: 6px; font-weight: 800; }
+    .tech-card p { font-size: 12px; color: var(--text); line-height: 1.55; }
+
+    
+    .sal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+    .sal-card { border-radius: 12px; padding: 20px 16px; text-align: center; border: 1px solid; }
+    .sal-stage { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); margin-bottom: 10px; }
+    .sal-range { font-size: 20px; font-weight: 900; line-height: 1.1; margin-bottom: 8px; }
+    .sal-note { font-size: 11px; color: var(--muted); line-height: 1.5; }
+
+    
+    .comp-wrap { overflow-x: auto; margin-top: 14px; }
+    .comp-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .comp-table th { color: white; padding: 12px 14px; text-align: left; font-weight: 700; font-size: 12px; }
+    .comp-table th:first-child { background: var(--text); }
+    .comp-table td { padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: top; line-height: 1.5; }
+    .comp-table tr:nth-child(even) td { background: var(--cmp-lt); }
+    .comp-table td:first-child { font-weight: 700; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
+
+    
+    .links-grid { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+    .lcard { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 18px; display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); transition: border-color 0.2s; }
+    .lcard .lc-icon { font-size: 20px; flex-shrink: 0; }
+    .lcard .lc-body strong { display: block; font-size: 13px; font-weight: 700; margin-bottom: 2px; }
+    .lcard .lc-body span { font-size: 12px; color: var(--muted); line-height: 1.4; }
+    .lcard .lc-arr { margin-left: auto; color: var(--muted); font-size: 18px; padding-left: 12px; }
+
+    
+    .checklist-wrap { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+    .cl-item { display: flex; align-items: flex-start; gap: 14px; padding: 13px 16px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; transition: all 0.18s; user-select: none; }
+    .cl-box { width: 22px; height: 22px; border: 2px solid var(--muted); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 900; color: white; flex-shrink: 0; font-size: 13px; margin-top: 1px; transition: all 0.18s; }
+    .cl-text { font-size: 13px; line-height: 1.55; }
+    .cl-score { text-align: center; margin-top: 12px; font-size: 13px; font-weight: 600; color: var(--muted); }
+    .cl-result { border-radius: 12px; padding: 20px; margin-top: 12px; display: none; border: 2px solid; }
+    .cl-result.show { display: block; }
+    .cl-result .verdict { font-size: 18px; font-weight: 800; }
+    .cl-result .sub { font-size: 13px; color: var(--text); margin-top: 8px; line-height: 1.6; }
+
+    
+    .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 7px; vertical-align: middle; flex-shrink: 0; }
+    .dot.g { background: #5A8A5E; }
+    .dot.y { background: #E0A33E; }
+    .dot.r { background: #C0563F; }
+    .crit-legend { display: flex; flex-wrap: wrap; gap: 18px; margin: 14px 0 4px; padding: 12px 18px; background: var(--cmp-lt); border: 1px solid var(--cmp-mid); border-radius: 10px; font-size: 12px; font-weight: 700; color: var(--text); }
+    .crit-legend span { display: flex; align-items: center; }
+
+    
+    .rank { display: flex; flex-direction: column; gap: 18px; margin-top: 16px; }
+    .rank-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 7px; }
+    .rank-name { font-size: 14px; font-weight: 800; }
+    .rank-score { font-size: 13px; font-weight: 800; color: var(--muted); }
+    .rank-bar { height: 28px; background: var(--border); border-radius: 8px; overflow: hidden; }
+    .rank-fill { height: 100%; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end; padding-right: 11px; color: white; font-size: 12px; font-weight: 800; min-width: 38px; }
+
+    
+    .vagas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+    .vaga-col { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+    .vaga-col-head { padding: 13px 15px; font-size: 13px; font-weight: 800; color: white; display: flex; align-items: center; gap: 8px; }
+    .vaga-role { padding: 13px 15px; border-bottom: 1px solid var(--border); }
+    .vaga-role strong { display: block; font-size: 13px; margin-bottom: 4px; }
+    .vaga-role span { font-size: 12px; color: var(--text); line-height: 1.5; }
+    .vaga-spacer { flex: 1; }
+    .vaga-btn { margin: 13px 15px 15px; text-align: center; padding: 11px 10px; border-radius: 8px; font-size: 12px; font-weight: 800; text-decoration: none; color: white; display: block; transition: opacity 0.2s; }
+    .vaga-btn:hover { opacity: 0.88; }
+
+    
+    footer { background: var(--rumo-blue); color: white; text-align: center; padding: 36px; margin-top: 10px; }
+    footer strong { display: block; font-size: 15px; margin-bottom: 6px; }
+    footer .ft-accent { font-family: 'Caveat', cursive; font-size: 24px; color: var(--rumo-yellow); display: block; margin-bottom: 8px; }
+    footer p { font-size: 12px; opacity: 0.7; }
+
+    
+    @media (max-width: 680px) {
+      header { padding: 24px 20px; }
+      header h1 { font-size: 23px; }
+      .hd-accent { font-size: 24px; }
+      nav { padding: 0 12px; }
+      .panel { padding: 0 12px 60px; }
+      .tech-grid { grid-template-columns: 1fr 1fr; }
+      .sal-grid { grid-template-columns: 1fr; }
+      .vagas-grid { grid-template-columns: 1fr; }
+
+      
+      .crit-table thead { display: none; }
+      .crit-table, .crit-table tbody, .crit-table tr, .crit-table td { display: block; width: 100%; }
+      .crit-table tr { border: 1px solid var(--cmp-mid); border-radius: 12px; margin-bottom: 16px; overflow: hidden; }
+      .crit-table tr:nth-child(even) td:not(:first-child) { background: transparent; }
+      .crit-table td:first-child { background: var(--cmp); color: white; font-size: 13px; font-weight: 800; text-transform: none; letter-spacing: 0; white-space: normal; padding: 12px 16px; }
+      .crit-table tr:nth-child(even) td:first-child { background: var(--cmp); }
+      .crit-table td:not(:first-child) { padding: 12px 16px 12px; border-bottom: 1px solid var(--border); }
+      .crit-table td:last-child { border-bottom: none; }
+      .crit-table td[data-label]::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 800; color: var(--muted); margin-bottom: 4px; }
+    }
+    @media print {
+      nav { display: none; }
+      .panel { display: block !important; }
+      .sc { break-inside: avoid; }
+    }
+  
+    
+    details.ac { border: 1px solid var(--border); border-radius: 12px; margin-bottom: 12px; background: var(--surface); overflow: hidden; }
+    details.ac summary { cursor: pointer; padding: 15px 18px; font-size: 14px; font-weight: 800; list-style: none; display: flex; gap: 12px; align-items: center; }
+    details.ac summary::-webkit-details-marker { display: none; }
+    details.ac summary::after { content: "+"; margin-left: auto; font-size: 20px; font-weight: 700; }
+    details.ac[open] summary::after { content: "\2212"; }
+    details.ac summary small { display: block; font-size: 12px; font-weight: 500; color: var(--text); margin-top: 2px; }
+    .ac-body { padding: 16px 18px 18px; font-size: 14px; line-height: 1.65; }
+    .ac-body p { margin-bottom: 10px; font-size: 14px; }
+    .ac-body h3 { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin: 14px 0 4px; }
+    .num { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--med); color: white; font-size: 13px; }
+    .btn-full { display: block; text-align: center; padding: 13px 16px; border-radius: 10px; background: var(--dir); color: white; font-weight: 800; font-size: 13px; text-decoration: none; margin-top: 16px; }
+    .steps { list-style: none; counter-reset: s; margin-top: 8px; }
+    .steps li { counter-increment: s; position: relative; padding: 10px 0 10px 44px; font-size: 14px; border-bottom: 1px solid var(--border); }
+    .steps li:last-child { border-bottom: none; }
+    .steps li::before { content: counter(s); position: absolute; left: 0; top: 9px; width: 28px; height: 28px; border-radius: 50%; color: white; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center; background: var(--cmp); }
+    nav { white-space: normal; display: flex; flex-wrap: wrap; justify-content: center; }
+    @media (max-width: 680px) { nav { position: static; display: grid; grid-template-columns: 1fr 1fr; } .tab-btn { padding: 12px 6px; } }
+    @media (max-width: 680px) { .tech-grid { grid-template-columns: 1fr; } }
+    @media print { details.ac .ac-body { display: block; } }
+
+    .tab-btn.soc.active { color: var(--soc); border-bottom-color: var(--soc); }
+    .soc .sc-head { background: var(--soc-lt); border-color: var(--soc-mid); }
+    .soc .sc-head h2 { color: var(--soc); }
+    .soc ul.sl li::before { color: var(--soc); }
+    .soc .tag { background: var(--soc-lt); color: var(--soc); border-color: var(--soc-mid); }
+    .soc .hbox { background: var(--soc-lt); border-color: var(--soc); }
+    .soc .accent { color: var(--soc); }
+    .soc .tech-card { background: var(--soc-lt); border-color: var(--soc-mid); }
+    .soc .tech-card strong { color: var(--soc); }
+    .soc .sal-card { background: var(--soc-lt); border-color: var(--soc-mid); }
+    .soc .sal-range { color: var(--soc); }
+    .comp-table th.h-soc { background: var(--soc); }
+    .soc .lcard:hover { border-color: var(--soc); }
+    .soc .cl-item:hover, .soc .cl-item.checked { background: var(--soc-lt); border-color: var(--soc); }
+    .soc .cl-item.checked .cl-box { background: var(--soc); border-color: var(--soc); }
+    .soc .cl-score span { color: var(--soc); font-weight: 800; }
+    .soc .cl-result { background: var(--soc-lt); border-color: var(--soc-mid); }
+    .soc .cl-result .verdict { color: var(--soc); }
+    
+    .rank-fill.soc { background: var(--soc); }
+    
+    .vaga-col-head.soc { background: var(--soc); }
+    .vaga-btn.soc { background: var(--soc); }
+    .tab-btn.ri.active { color: var(--ri); border-bottom-color: var(--ri); }
+    .ri .sc-head { background: var(--ri-lt); border-color: var(--ri-mid); }
+    .ri .sc-head h2 { color: var(--ri); }
+    .ri ul.sl li::before { color: var(--ri); }
+    .ri .tag { background: var(--ri-lt); color: var(--ri); border-color: var(--ri-mid); }
+    .ri .hbox { background: var(--ri-lt); border-color: var(--ri); }
+    .ri .accent { color: var(--ri); }
+    .ri .tech-card { background: var(--ri-lt); border-color: var(--ri-mid); }
+    .ri .tech-card strong { color: var(--ri); }
+    .ri .sal-card { background: var(--ri-lt); border-color: var(--ri-mid); }
+    .ri .sal-range { color: var(--ri); }
+    .comp-table th.h-ri { background: var(--ri); }
+    .ri .lcard:hover { border-color: var(--ri); }
+    .ri .cl-item:hover, .ri .cl-item.checked { background: var(--ri-lt); border-color: var(--ri); }
+    .ri .cl-item.checked .cl-box { background: var(--ri); border-color: var(--ri); }
+    .ri .cl-score span { color: var(--ri); font-weight: 800; }
+    .ri .cl-result { background: var(--ri-lt); border-color: var(--ri-mid); }
+    .ri .cl-result .verdict { color: var(--ri); }
+    
+    .rank-fill.ri { background: var(--ri); }
+    
+    .vaga-col-head.ri { background: var(--ri); }
+    .vaga-btn.ri { background: var(--ri); }
+    .tab-btn.his.active { color: var(--his); border-bottom-color: var(--his); }
+    .his .sc-head { background: var(--his-lt); border-color: var(--his-mid); }
+    .his .sc-head h2 { color: var(--his); }
+    .his ul.sl li::before { color: var(--his); }
+    .his .tag { background: var(--his-lt); color: var(--his); border-color: var(--his-mid); }
+    .his .hbox { background: var(--his-lt); border-color: var(--his); }
+    .his .accent { color: var(--his); }
+    .his .tech-card { background: var(--his-lt); border-color: var(--his-mid); }
+    .his .tech-card strong { color: var(--his); }
+    .his .sal-card { background: var(--his-lt); border-color: var(--his-mid); }
+    .his .sal-range { color: var(--his); }
+    .comp-table th.h-his { background: var(--his); }
+    .his .lcard:hover { border-color: var(--his); }
+    .his .cl-item:hover, .his .cl-item.checked { background: var(--his-lt); border-color: var(--his); }
+    .his .cl-item.checked .cl-box { background: var(--his); border-color: var(--his); }
+    .his .cl-score span { color: var(--his); font-weight: 800; }
+    .his .cl-result { background: var(--his-lt); border-color: var(--his-mid); }
+    .his .cl-result .verdict { color: var(--his); }
+    
+    .rank-fill.his { background: var(--his); }
+    
+    .vaga-col-head.his { background: var(--his); }
+    .vaga-btn.his { background: var(--his); }
+    .tab-btn.cen.active { color: var(--cen); border-bottom-color: var(--cen); }
+    .cen .sc-head { background: var(--cen-lt); border-color: var(--cen-mid); }
+    .cen .sc-head h2 { color: var(--cen); }
+    .cen ul.sl li::before { color: var(--cen); }
+    .cen .tag { background: var(--cen-lt); color: var(--cen); border-color: var(--cen-mid); }
+    .cen .hbox { background: var(--cen-lt); border-color: var(--cen); }
+    .cen .accent { color: var(--cen); }
+    .cen .tech-card { background: var(--cen-lt); border-color: var(--cen-mid); }
+    .cen .tech-card strong { color: var(--cen); }
+    .cen .sal-card { background: var(--cen-lt); border-color: var(--cen-mid); }
+    .cen .sal-range { color: var(--cen); }
+    .comp-table th.h-cen { background: var(--cen); }
+    .cen .lcard:hover { border-color: var(--cen); }
+    .cen .cl-item:hover, .cen .cl-item.checked { background: var(--cen-lt); border-color: var(--cen); }
+    .cen .cl-item.checked .cl-box { background: var(--cen); border-color: var(--cen); }
+    .cen .cl-score span { color: var(--cen); font-weight: 800; }
+    .cen .cl-result { background: var(--cen-lt); border-color: var(--cen-mid); }
+    .cen .cl-result .verdict { color: var(--cen); }
+    
+    .rank-fill.cen { background: var(--cen); }
+    
+    .vaga-col-head.cen { background: var(--cen); }
+    .vaga-btn.cen { background: var(--cen); }
+    .vagas-grid { grid-template-columns: repeat(2, 1fr); }
+    @media (min-width: 681px) { .comp-table.crit-table { table-layout: fixed; font-size: 12px; } .comp-table.crit-table th:first-child { width: 20%; } .comp-table.crit-table td, .comp-table.crit-table th { padding: 10px 9px; overflow-wrap: break-word; } .comp-table.crit-table td:first-child { white-space: normal; font-size: 10px; letter-spacing: 0; } }
+    @media (max-width: 680px) { .vagas-grid { grid-template-columns: 1fr; } }
+
+:root{--ri:#3B503F;--ri-lt:#EAEFEB;--ri-mid:#C2CFC4;--his:#6B2F3C;--his-lt:#F6EAED;--his-mid:#DCC0C8;--cen:#C24A34;--cen-lt:#FFF0ED;--cen-mid:#FBC9BE;--soc:#8A5A14;--soc-lt:#FFF4E4;--soc-mid:#F5D9AC;}
+</style>
+</head>
+<body>
+<header>
+<div class="hd-logo"><svg viewBox="-12 0 284 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Instituto Rumo">
+      <text x="130" y="62" font-family="'Montserrat', Arial, sans-serif" font-size="58" font-weight="800" font-style="italic" fill="#FFFFFF" text-anchor="middle" letter-spacing="-1">Rumo</text>
+      <text x="130" y="85" font-family="'Montserrat', Arial, sans-serif" font-size="13" font-weight="600" fill="#FDDED5" text-anchor="middle" letter-spacing="3">ORIENTAÇÃO PROFISSIONAL</text>
+    </svg></div>
+<div class="hd-eyebrow">Instituto Rumo · Guia de Carreira</div>
+<h1>Relações Internacionais · História · Artes Cênicas · Ciências Sociais / Ciência Política
+    <span class="hd-accent">pesquisar antes de escolher</span>
+  </h1>
+<p class="hd-sub">Quatro cursos de gente, sociedade e cultura. Leia cada um com calma, anote o que animou e o que incomodou, e leve tudo pra próxima sessão.</p>
+</header>
+<nav>
+<button class="tab-btn ri active" data-c="ri" onclick="show('ri')">🌍 Relações Internacionais</button>
+<button class="tab-btn his" data-c="his" onclick="show('his')">📜 História</button>
+<button class="tab-btn cen" data-c="cen" onclick="show('cen')">🎭 Artes Cênicas</button>
+<button class="tab-btn soc" data-c="soc" onclick="show('soc')">🗳️ Ciências Sociais / Política</button>
+<button class="tab-btn cmp" data-c="cmp" onclick="show('cmp')">🔎 Comparar</button>
+<button class="tab-btn cri" data-c="cri" onclick="show('cri')">🪞 Seus critérios</button>
+</nav>
+<div class="panel ri active" id="p-ri">
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">📖</span><h2>O que é o curso de Relações Internacionais?</h2></div>
+    <div class="sc-body">
+<p>É o curso de quem se interessa por como países, empresas e organizações se relacionam: política externa, economia, conflitos, cooperação, cultura. É um <strong>bacharelado de 4 anos</strong>, multidisciplinar. A <strong>UnB criou o primeiro curso de graduação em RI do Brasil, em 1974</strong>.</p><ul class="sl" style="margin-top:14px;"><li><strong>1º–2º ano:</strong> Teoria das Relações Internacionais, história, ciência política, economia, Direito Internacional e idiomas.</li><li><strong>2º–3º ano:</strong> Política externa brasileira, organizações internacionais, segurança internacional, comércio e integração regional.</li><li><strong>4º ano:</strong> Negociação, aprofundamento, estágio e trabalho de conclusão.</li></ul><div class="hbox" style="margin-top:14px;">🏛️ <strong>Diplomacia não é o curso de RI:</strong> o concurso do Instituto Rio Branco (CACD) aceita <strong>qualquer graduação</strong> reconhecida e é exclusivo para brasileiros natos. Dá para tentar vindo de RI, Direito, Comércio Exterior ou outra área.</div>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">💼</span><h2>O que esse profissional pode fazer?</h2></div>
+    <div class="sc-body">
+<ul class="sl"><li><strong>Diplomacia:</strong> representar o Brasil e negociar com outros países, via concurso do Itamaraty.</li><li><strong>Comércio e negócios internacionais:</strong> atuar em empresas, bancos e consultorias.</li><li><strong>Organizações internacionais:</strong> projetos em agências da ONU, bancos de desenvolvimento e outros organismos.</li><li><strong>Embaixadas:</strong> funções de apoio político, econômico, cultural ou comercial em representações estrangeiras.</li><li><strong>Cooperação e ONGs:</strong> refugiados, meio ambiente, direitos humanos.</li><li><strong>Relações governamentais:</strong> ponte entre empresas ou entidades e o poder público.</li><li><strong>Análise de risco e geopolítica:</strong> explicar cenários para quem precisa decidir.</li><li><strong>Pesquisa, ensino e jornalismo internacional.</strong> </li></ul>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">🧠</span><h2>Que habilidades e interesses você precisa ter?</h2></div>
+    <div class="sc-body">
+<p>RI pede curiosidade pelo mundo e disposição para ler, escrever e conversar sobre assuntos complexos.</p><div class="tags"><span class="tag">Idiomas</span><span class="tag">Geopolítica</span><span class="tag">História</span><span class="tag">Economia</span><span class="tag">Escrita analítica</span><span class="tag">Negociação</span><span class="tag">Adaptabilidade cultural</span><span class="tag">Leitura intensa</span><span class="tag">Pensamento estratégico</span><span class="tag">Paciência com processos longos</span></div><div class="hbox" style="margin-top:18px;"><span class="accent">Pergunta pra você:</span> quando sai uma notícia sobre outro país, você tem vontade de entender os interesses de cada lado?</div>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">⚠️</span><h2>Quais são os desafios da profissão?</h2></div>
+    <div class="sc-body">
+<div class="cbox"><strong>A diplomacia tem poucas vagas.</strong> O edital de 2026 abriu 60. A preparação costuma levar anos.</div><div class="cbox"><strong>Fora dela, não existe um cargo óbvio.</strong> Quem se forma precisa construir o próprio caminho, com idiomas, estágio e especialização.</div><div class="cbox"><strong>Viajar é possível, mas não é a regra.</strong> Muitos trabalhos em RI são de escritório, em uma cidade só.</div><div class="cbox"><strong>Diplomata muda de país.</strong> Isso encanta algumas pessoas e pesa para outras: família, amizades e rotina mudam junto, e há postos em lugares difíceis.</div><div class="cbox"><strong>Começo modesto no setor privado.</strong> Muito distante do salário inicial da diplomacia.</div>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">🤖</span><h2>Como a tecnologia está mudando a área?</h2></div>
+    <div class="sc-body">
+<div class="tech-grid"><div class="tech-card"><div class="tc-icon">📡</div><strong>Diplomacia digital</strong><p>Países disputam narrativas também nas redes.</p></div><div class="tech-card"><div class="tc-icon">🤖</div><strong>IA em análise</strong><p>Ferramentas resumem documentos e monitoram crises.</p></div><div class="tech-card"><div class="tc-icon">🔒</div><strong>Cibersegurança</strong><p>Conflitos e acordos também acontecem no mundo digital.</p></div><div class="tech-card"><div class="tc-icon">🗣️</div><strong>Tradução automática</strong><p>Ajuda no básico, mas não lê contexto político nem cultural.</p></div><div class="tech-card"><div class="tc-icon">🌐</div><strong>Trabalho remoto</strong><p>Dá para atuar em projetos internacionais à distância.</p></div><div class="tech-card"><div class="tc-icon">🕵️</div><strong>Desinformação</strong><p>Identificar e responder a campanhas falsas virou tema de trabalho.</p></div></div><p class="note">⚡ Relatórios e resumos ficam mais automatizados. Negociar, construir confiança e decidir continuam dependendo de pessoas.</p>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">🇧🇷</span><h2>Como é o mercado de trabalho no Brasil?</h2></div>
+    <div class="sc-body">
+<ul class="sl"><li><strong>Brasília concentra muita coisa de RI:</strong> lá ficam o Itamaraty, o Instituto Rio Branco, mais de cem embaixadas e escritórios de organismos internacionais.</li><li><strong>Setor público federal e entidades de representação</strong> concentram oportunidades de estágio na capital.</li><li><strong>No privado,</strong> comércio exterior, relações governamentais e consultoria são portas comuns.</li><li><strong>Organismos internacionais</strong> costumam exigir idiomas fortes e, muitas vezes, pós-graduação.</li></ul>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">🎓</span><h2>Especialização: para onde ir depois?</h2></div>
+    <div class="sc-body">
+<p>Escolher um foco ajuda a dar direção ao curso:</p><div class="tags"><span class="tag">Diplomacia (CACD)</span><span class="tag">Comércio internacional</span><span class="tag">Direito Internacional</span><span class="tag">Organizações internacionais</span><span class="tag">Segurança e defesa</span><span class="tag">Cooperação e desenvolvimento</span><span class="tag">Direitos humanos</span><span class="tag">Meio ambiente e clima</span><span class="tag">Estudos de região (Ásia, África, Oriente Médio)</span><span class="tag">Relações governamentais</span></div>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">💰</span><h2>Quanto ganha quem se forma em RI?</h2></div>
+    <div class="sc-body">
+<p>Valores brutos, por mês. São dois mundos bem diferentes.</p><div class="sal-grid"><div class="sal-card"><div class="sal-stage">Setor privado</div><div class="sal-range">R$ 4,3k–8,5k</div><div class="sal-note">Referência: analista de comércio exterior, de média geral a sênior (sites de salário, 2026).</div></div><div class="sal-card"><div class="sal-stage">Diplomata na entrada</div><div class="sal-range">R$ 22,5k</div><div class="sal-note">3º Secretário: R$ 22.558,56 (edital CACD 2026).</div></div><div class="sal-card"><div class="sal-stage">Diplomata no topo</div><div class="sal-range">R$ 36,7k</div><div class="sal-note">Ministro de Primeira Classe, tabela de 2026. Não é automático que todos cheguem.</div></div></div><div class="hbox" style="margin-top:18px;"><strong>Sobre morar fora:</strong> diplomata em posto no exterior recebe por regras próprias, em moeda estrangeira e ajustadas ao custo de vida do país. Não compare direto com o salário em Brasília.</div>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">🎧</span><h2>Pra ouvir e assistir</h2></div>
+    <div class="sc-body">
+<div class="links-grid"><a href="https://www.youtube.com/watch?v=YupKN87OyKY" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🎙️</span><div class="lc-body"><strong>Podcast Segunda a Sexta: EP 39 · Tudo sobre o curso de Relações Internacionais</strong><span>Episódio completo sobre o curso, 34 min</span></div><span class="lc-arr">→</span></a><a href="https://guiadoestudante.abril.com.br/profissoes/relacoes-internacionais/" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">📘</span><div class="lc-body"><strong>Guia de Profissões do Guia do Estudante: Relações Internacionais</strong><span>Página do curso com o que se estuda, onde se atua e o mercado</span></div><span class="lc-arr">→</span></a></div>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">🔗</span><h2>Onde pesquisar mais?</h2></div>
+    <div class="sc-body">
+<div class="links-grid"><a href="https://irel.unb.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🎓</span><div class="lc-body"><strong>IREL / UnB</strong><span>Instituto de Relações Internacionais: grade, professores, projetos</span></div><span class="lc-arr">→</span></a><a href="https://www.gov.br/mre/pt-br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🏛️</span><div class="lc-body"><strong>Itamaraty</strong><span>Carreira diplomática, Instituto Rio Branco e política externa</span></div><span class="lc-arr">→</span></a><a href="https://www.cebraspe.org.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🎯</span><div class="lc-body"><strong>Cebraspe</strong><span>Organiza o concurso de diplomata: leia o edital do CACD</span></div><span class="lc-arr">→</span></a><a href="https://brasil.un.org/pt-br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🌐</span><div class="lc-body"><strong>ONU Brasil</strong><span>O que as agências da ONU fazem no país</span></div><span class="lc-arr">→</span></a></div>
+    </div>
+  </div>
+
+  <div class="sc">
+    <div class="sc-head"><span class="sc-icon">✅</span><h2>Relações Internacionais é para você se…</h2></div>
+    <div class="sc-body">
+<p style="color:var(--muted); margin-bottom:6px;">Marque os itens com os quais você se identifica de verdade, não os que você gostaria que fossem verdade:</p>
+      <div class="checklist-wrap" id="cl-ri"><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Tenho interesse real por política internacional e pelo que acontece em outros países.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Gosto de estudar idiomas e quero chegar a um nível alto.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Gosto de ler textos longos de história, política e economia.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Escrever análises e defender ideias me agrada.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Consigo ouvir posições diferentes e procurar um acordo.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Me adapto bem a ambientes e costumes diferentes.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Aceito que não existe um único emprego esperando quem se forma.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Se for tentar diplomacia, topo anos de estudo sem garantia.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Conseguiria imaginar mudar de país e recomeçar a rotina várias vezes.</div></div><div class="cl-item" onclick="toggle(this,'cl-ri')"><div class="cl-box"></div><div class="cl-text">Também veria sentido em trabalhar com temas internacionais morando em uma cidade só.</div></div></div>
+      <div class="cl-score">Marcados: <span id="sc-ri">0 de 10</span></div>
+      <div class="cl-result" id="res-ri"><div class="sub">Guarde esse número. Ele não diz se esse é o curso certo pra você, é só mais um dado pra levar na próxima sessão.</div></div>
+    </div>
+  </div>
+
+</div>
+<div class="panel his" id="p-his">
+<div class="sc"><div class="sc-head"><span class="sc-icon">📖</span><h2>O que é o curso de História?</h2></div><div class="sc-body">
+<p>História estuda as sociedades no tempo a partir de vestígios: documentos, jornais, imagens, objetos, relatos. Decorar datas é a menor parte. O centro do curso é <strong>interpretar fontes</strong>. Dura cerca de <strong>4 anos</strong> e existe como <strong>licenciatura</strong> (para dar aula na educação básica) e <strong>bacharelado</strong> (mais voltado à pesquisa).</p><ul class="sl" style="margin-top:14px;"><li><strong>Base:</strong> Introdução aos estudos históricos, teoria, e os períodos Antigo e Medieval. Muita leitura.</li><li><strong>Meio do curso:</strong> História do Brasil, das Américas, da África, Moderna e Contemporânea, métodos de pesquisa e trabalho com fontes.</li><li><strong>Final:</strong> Monografia ou trabalho de conclusão. Na licenciatura, entram as disciplinas pedagógicas e o estágio em escola.</li></ul><div class="hbox">🏛️ <strong>Profissão regulamentada:</strong> a Lei 14.038/2020 regulamenta a profissão de historiador. Para dar aula na educação básica, o caminho é a licenciatura.</div><p class="note">Nomes e ordem das disciplinas variam. Confira a grade de cada universidade.</p>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">💼</span><h2>O que dá pra fazer com essa formação?</h2></div><div class="sc-body">
+<ul class="sl"><li><strong>Dar aula:</strong> no ensino fundamental, no médio, em cursos preparatórios e, com mestrado e doutorado, na universidade.</li><li><strong>Pesquisar:</strong> investigar um tema em arquivos, bibliotecas e entrevistas.</li><li><strong>Trabalhar com arquivos e memória:</strong> organizar e analisar documentos de instituições, famílias e empresas.</li><li><strong>Patrimônio:</strong> participar de inventários e estudos para preservação.</li><li><strong>Direitos humanos e memória:</strong> pesquisa em projetos de memória, ONGs, comunidades e instituições que investigam violações de direitos.</li><li><strong>Museus e centros culturais:</strong> pesquisa para exposições e ações educativas.</li><li><strong>Consultoria histórica:</strong> para filmes, séries, livros, jogos e reportagens.</li><li><strong>Mercado editorial e divulgação:</strong> livros, materiais didáticos, podcasts e canais sobre história.</li></ul>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🧠</span><h2>Que habilidades e interesses aparecem na rotina?</h2></div><div class="sc-body">
+<div class="tags"><span class="tag">Gosto por leitura</span><span class="tag">Escrita</span><span class="tag">Interpretação</span><span class="tag">Pensamento crítico</span><span class="tag">Pesquisa</span><span class="tag">Paciência</span><span class="tag">Argumentação</span><span class="tag">Curiosidade pelo passado</span></div><div class="hbox" style="margin-top:18px;"><span class="accent">Pergunta pra você:</span> diante de duas versões sobre o mesmo acontecimento, você quer escolher uma logo ou descobrir quem contou cada uma e por quê?</div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">⚠️</span><h2>Desafios reais</h2></div><div class="sc-body">
+<div class="cbox"><strong>Muita leitura e escrita.</strong> Textos longos e densos fazem parte do curso inteiro.</div><div class="cbox"><strong>A sala de aula é o caminho mais comum.</strong> Quem não quer ensinar precisa construir o percurso em pesquisa, patrimônio, memória ou cultura.</div><div class="cbox"><strong>Pesquisa depende de pós e de bolsa.</strong> A carreira acadêmica costuma pedir mestrado e doutorado, e bolsa tem prazo.</div><div class="cbox"><strong>Salário varia muito.</strong> Muda conforme a rede, a escola, a carga horária e a titulação.</div><div class="cbox"><strong>Temas em disputa.</strong> Ensinar e divulgar história envolve debates acalorados.</div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🤖</span><h2>Como a tecnologia e a IA mudam a área?</h2></div><div class="sc-body">
+<div class="tech-grid"><div class="tech-card"><div class="tc-icon">🗄️</div><strong>Arquivos digitalizados</strong><p>Cada vez mais documentos podem ser consultados pela internet.</p></div><div class="tech-card"><div class="tc-icon">🤖</div><strong>IA e transcrição</strong><p>Ajuda a ler grandes volumes de texto. Criticar a fonte e interpretar continua sendo o ofício.</p></div><div class="tech-card"><div class="tc-icon">🎧</div><strong>Divulgação digital</strong><p>Podcasts, vídeos e jogos abriram novos espaços para falar de história.</p></div></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🇧🇷</span><h2>Mercado no Brasil</h2></div><div class="sc-body">
+<ul class="sl"><li><strong>Onde há trabalho:</strong> escolas, universidades, arquivos, museus, centros de memória, órgãos de patrimônio, editoras e produtoras.</li><li><strong>Concursos:</strong> redes públicas de ensino são a porta mais frequente. O piso nacional do magistério na rede pública em 2026 é de R$ 5.130,63 para 40 horas, e vale como referência mínima para a carreira docente.</li><li><strong>Concurso de historiador:</strong> existe, com menos vagas. Em 2026, a Prefeitura de Olímpia (SP) ofereceu R$ 3.633,50 por 40 horas.</li><li><strong>Pesquisa:</strong> passa muito por universidades, institutos, bolsas e projetos.</li></ul>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🎓</span><h2>Especializações: pra onde dá pra ir?</h2></div><div class="sc-body">
+<div class="tags"><span class="tag">Ensino de História</span><span class="tag">História pública</span><span class="tag">Patrimônio e memória</span><span class="tag">Arquivos e documentação</span><span class="tag">História do Brasil</span><span class="tag">História da África</span><span class="tag">História da ciência</span><span class="tag">Consultoria para audiovisual</span><span class="tag">Mestrado e doutorado</span></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">💰</span><h2>Quanto ganha?</h2></div><div class="sc-body">
+<div class="sal-grid"><div class="sal-card"><div class="sal-stage">Piso salarial</div><div class="sal-range">R$ 3.020</div><div class="sal-note">Valor médio previsto em convenções e acordos.</div></div><div class="sal-card"><div class="sal-stage">Média</div><div class="sal-range">R$ 4.271</div><div class="sal-note">Média do salário base com carteira assinada.</div></div><div class="sal-card"><div class="sal-stage">Teto salarial</div><div class="sal-range">R$ 6.934</div><div class="sal-note">Faixa alta registrada na pesquisa.</div></div></div><div class="hbox" style="margin-top:18px;"><strong>Atenção ao recorte:</strong> os valores acima são do cargo "Pesquisador em História" (87 profissionais, 41 horas semanais). Para <a href="https://www.salario.com.br/profissao/professor-de-historia-no-ensino-medio-cbo-232140/" target="_blank" rel="noopener">professor de História no ensino médio</a>, a média é de R$ 4.884 por 24 horas semanais, indo de R$ 2.600 a R$ 9.952.</div><p class="note">Fonte: <a href="https://www.salario.com.br/profissao/pesquisador-em-historia-cbo-203520" target="_blank" rel="noopener">Portal Salário, com dados do CAGED</a>, atualização de 05/11/2026. Média nacional de salário base CLT. Concursos, trabalho como pessoa jurídica, bolsas e freelas ficam de fora dessa conta.</p>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🎧</span><h2>Pra ouvir e assistir</h2></div><div class="sc-body">
+<div class="links-grid"><a href="https://www.youtube.com/watch?v=48lKcazKjak" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🎙️</span><div class="lc-body"><strong>Podcast Segunda a Sexta: EP 28 · Tudo sobre o curso de História</strong><span>Episódio de 23 minutos, publicado em 2024</span></div><span class="lc-arr">→</span></a><a href="https://guiadoestudante.abril.com.br/profissoes/historia/" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">📘</span><div class="lc-body"><strong>Guia de Profissões: História</strong><span>Página do Guia do Estudante sobre o curso</span></div><span class="lc-arr">→</span></a></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🔗</span><h2>Onde pesquisar?</h2></div><div class="sc-body">
+<div class="links-grid"><a href="https://anpuh.org.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">📜</span><div class="lc-body"><strong>ANPUH Brasil</strong><span>Associação Nacional de História: profissão, eventos e pesquisa</span></div><span class="lc-arr">→</span></a><a href="https://www.gov.br/arquivonacional/pt-br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🗄️</span><div class="lc-body"><strong>Arquivo Nacional</strong><span>Acervos e documentos para conhecer o trabalho com fontes</span></div><span class="lc-arr">→</span></a><a href="https://cpdoc.fgv.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🔎</span><div class="lc-body"><strong>FGV CPDOC</strong><span>Centro de pesquisa e documentação em história do Brasil</span></div><span class="lc-arr">→</span></a><a href="https://www.gov.br/casaruibarbosa/pt-br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">📚</span><div class="lc-body"><strong>Fundação Casa de Rui Barbosa</strong><span>Instituição de pesquisa, arquivo e museu no Rio</span></div><span class="lc-arr">→</span></a></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">✅</span><h2>Checklist: História</h2></div><div class="sc-body">
+<p style="color:var(--muted);margin-bottom:6px;">Marque o que combina com você de verdade, e não o que você gostaria que combinasse.</p><div class="checklist-wrap" id="cl-his"><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Quero entender por que as coisas chegaram a ser como são.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Gosto de ler, inclusive textos longos.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Gosto de pesquisar um assunto a fundo.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Tenho curiosidade por documentos, cartas, fotos e jornais antigos.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Gosto de comparar versões diferentes sobre o mesmo fato.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Consigo defender uma ideia com argumentos.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Gosto de escrever textos explicando o que descobri.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Consigo me imaginar dando aula, pelo menos em parte da carreira.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Tenho paciência para pesquisas que demoram a dar resposta.</div></div><div class="cl-item" onclick="toggle(this,'cl-his')"><div class="cl-box"></div><div class="cl-text">Topo continuar estudando depois da graduação.</div></div></div><div class="cl-score">Marcados: <span id="sc-his">0 de 10</span></div><div class="cl-result" id="res-his"><div class="sub">Guarde esse número. Ele não diz qual curso escolher, é só mais um dado pra levar pra próxima sessão.</div></div>
+</div></div>
+</div>
+<div class="panel cen" id="p-cen">
+<div class="sc"><div class="sc-head"><span class="sc-icon">📖</span><h2>O que é o curso de Artes Cênicas?</h2></div><div class="sc-body">
+<p>É o curso de quem quer fazer e pensar a cena: atuação, direção, corpo, voz, texto, cenário e ensino de teatro. Dura em geral <strong>4 anos</strong> e pode aparecer como <strong>bacharelado</strong> (atuação, direção, cenografia, teoria) ou <strong>licenciatura</strong> (para dar aula). O nome muda: Artes Cênicas ou Teatro.</p><ul class="sl" style="margin-top:14px;"><li><strong>Base:</strong> interpretação, expressão corporal e vocal, improvisação, história do teatro.</li><li><strong>Meio do curso:</strong> dramaturgia, direção, encenação, cenografia, figurino, luz e montagens.</li><li><strong>Final:</strong> espetáculo ou trabalho de conclusão. Na licenciatura, disciplinas pedagógicas e estágio em escola.</li></ul><div class="hbox">🏛️ <strong>Registro profissional (DRT):</strong> a Lei 6.533/1978 regulamenta a profissão de artista e exige registro para trabalhar. Ele pode vir de um curso superior ou técnico da área, ou de um atestado de capacitação emitido pelo sindicato.</div><p class="note">Várias universidades pedem Teste de Habilidade Específica. Confira o edital com antecedência.</p>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">💼</span><h2>O que dá pra fazer com essa formação?</h2></div><div class="sc-body">
+<ul class="sl"><li><strong>Atuar:</strong> teatro, audiovisual, publicidade, dublagem, contação de histórias e eventos.</li><li><strong>Dirigir:</strong> conduzir ensaios e montagens de grupos e companhias.</li><li><strong>Escrever:</strong> dramaturgia, roteiro, crítica e projetos para editais.</li><li><strong>Dar aula:</strong> teatro em escolas (com licenciatura), cursos livres e oficinas.</li><li><strong>Teatro social:</strong> oficinas em ONGs, comunidades, hospitais e projetos socioeducativos, inclusive com Teatro do Oprimido, criado pelo brasileiro Augusto Boal.</li><li><strong>Produzir cultura:</strong> captar recursos, inscrever projetos e organizar temporadas e festivais.</li><li><strong>Bastidores:</strong> cenografia, figurino, iluminação e preparação de elenco.</li><li><strong>Empresas:</strong> treinamentos de comunicação e expressão.</li></ul>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🧠</span><h2>Que habilidades e interesses aparecem na rotina?</h2></div><div class="sc-body">
+<div class="tags"><span class="tag">Presença corporal</span><span class="tag">Voz</span><span class="tag">Escuta</span><span class="tag">Criatividade</span><span class="tag">Disciplina</span><span class="tag">Leitura de textos</span><span class="tag">Trabalho em grupo</span><span class="tag">Lidar com crítica</span><span class="tag">Iniciativa</span><span class="tag">Resistência física</span></div><div class="hbox" style="margin-top:18px;"><span class="accent">Pergunta pra você:</span> o que te puxa no teatro é estar no palco, escrever, dirigir, ensinar ou usar a cena pra mexer com um grupo?</div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">⚠️</span><h2>Desafios reais</h2></div><div class="sc-body">
+<div class="cbox"><strong>Renda instável.</strong> Grande parte do trabalho é por projeto, temporada ou cachê, com meses cheios e meses vazios.</div><div class="cbox"><strong>Teste atrás de teste.</strong> Ouvir "não" faz parte, e nem sempre tem a ver com talento.</div><div class="cbox"><strong>Ensaio pouco pago.</strong> Muitas montagens independentes remuneram pouco ou dependem de bilheteria.</div><div class="cbox"><strong>Editais e burocracia.</strong> Boa parte da cultura vive de leis de incentivo, que mudam conforme o governo.</div><div class="cbox"><strong>Mercado concentrado.</strong> Rio e São Paulo reúnem muitas produções, e contatos pesam bastante.</div><div class="cbox"><strong>Corpo e fim de semana.</strong> Ensaios à noite, apresentações em feriados e cuidado constante com voz e corpo.</div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🤖</span><h2>Como a tecnologia e a IA mudam a área?</h2></div><div class="sc-body">
+<div class="tech-grid"><div class="tech-card"><div class="tc-icon">📱</div><strong>Selftape</strong><p>Muitos testes são feitos por vídeo gravado em casa.</p></div><div class="tech-card"><div class="tc-icon">🎙️</div><strong>Voz sintética</strong><p>A IA pressiona a dublagem e a locução. Direitos sobre voz e imagem viraram debate.</p></div><div class="tech-card"><div class="tc-icon">🎬</div><strong>Streaming</strong><p>Abriu mais produções audiovisuais para quem atua e escreve.</p></div><div class="tech-card"><div class="tc-icon">📲</div><strong>Criação própria</strong><p>Redes servem de vitrine e podem virar fonte de renda.</p></div><div class="tech-card"><div class="tc-icon">💡</div><strong>Cena multimídia</strong><p>Projeção, som e vídeo entram cada vez mais nos espetáculos.</p></div><div class="tech-card"><div class="tc-icon">🤝</div><strong>O ao vivo</strong><p>A presença diante de uma plateia segue sendo o centro do teatro.</p></div></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🇧🇷</span><h2>Mercado no Brasil</h2></div><div class="sc-body">
+<ul class="sl"><li><strong>Várias frentes ao mesmo tempo:</strong> é comum juntar aula, oficina, espetáculo, publicidade e produção no mesmo mês.</li><li><strong>Emprego com carteira:</strong> é só uma parte. Nas contratações formais de ator de teatro houve mais desligamentos que admissões em 12 meses até outubro de 2026.</li><li><strong>Onde há trabalho:</strong> escolas, companhias, produtoras, instituições culturais, ONGs, projetos sociais e eventos.</li><li><strong>Concursos:</strong> existem principalmente para professor de arte, com licenciatura.</li></ul>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🎓</span><h2>Especializações: pra onde dá pra ir?</h2></div><div class="sc-body">
+<div class="tags"><span class="tag">Atuação</span><span class="tag">Direção teatral</span><span class="tag">Dramaturgia</span><span class="tag">Teatro-educação</span><span class="tag">Teatro comunitário</span><span class="tag">Cenografia</span><span class="tag">Figurino</span><span class="tag">Iluminação</span><span class="tag">Dublagem</span><span class="tag">Produção cultural</span><span class="tag">Arteterapia (pós)</span></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">💰</span><h2>Quanto ganha?</h2></div><div class="sc-body">
+<div class="sal-grid"><div class="sal-card"><div class="sal-stage">Piso salarial</div><div class="sal-range">R$ 2.449</div><div class="sal-note">Média de convenções e acordos.</div></div><div class="sal-card"><div class="sal-stage">Média</div><div class="sal-range">R$ 3.728</div><div class="sal-note">A mediana é R$ 2.844: metade ganha até isso.</div></div><div class="sal-card"><div class="sal-stage">Teto salarial</div><div class="sal-range">R$ 4.534</div><div class="sal-note">Faixa alta registrada na pesquisa.</div></div></div><div class="hbox" style="margin-top:18px;"><strong>Atenção ao recorte:</strong> são valores de ator de teatro com carteira assinada, 40 horas. Cachê, bilheteria, aulas avulsas e publicidade ficam de fora, e variam muito.</div><p class="note">Fonte: <a href="https://www.salario.com.br/profissao/ator-de-teatro-cbo-262505/" target="_blank" rel="noopener">Portal Salário, dados do CAGED</a>, atualização de 03/12/2026.</p>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🎧</span><h2>Pra ouvir e assistir</h2></div><div class="sc-body">
+<div class="links-grid"><a href="https://www.youtube.com/watch?v=kC5ES4p_BWY" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🎙️</span><div class="lc-body"><strong>Podcast Segunda a Sexta: EP 38 · Tudo sobre o curso de Artes Cênicas</strong><span>Episódio de 26 minutos, publicado em 2024</span></div><span class="lc-arr">→</span></a><a href="https://guiadoestudante.abril.com.br/profissoes/teatro/" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">📘</span><div class="lc-body"><strong>Guia de Profissões: Teatro</strong><span>Página do Guia do Estudante sobre o curso</span></div><span class="lc-arr">→</span></a></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🔗</span><h2>Onde pesquisar?</h2></div><div class="sc-body">
+<div class="links-grid"><a href="https://www.gov.br/funarte/pt-br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🎭</span><div class="lc-body"><strong>Funarte</strong><span>Editais e programas federais de artes</span></div><span class="lc-arr">→</span></a><a href="https://enciclopedia.itaucultural.org.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">📚</span><div class="lc-body"><strong>Enciclopédia Itaú Cultural</strong><span>Artistas, grupos e história do teatro brasileiro</span></div><span class="lc-arr">→</span></a><a href="https://www.satedrj.org.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🪪</span><div class="lc-body"><strong>SATED-RJ</strong><span>Sindicato dos artistas: registro profissional e pisos</span></div><span class="lc-arr">→</span></a><a href="https://www.unirio.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🎓</span><div class="lc-body"><strong>UNIRIO</strong><span>Universidade pública no Rio com cursos de teatro</span></div><span class="lc-arr">→</span></a></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">✅</span><h2>Checklist: Artes Cênicas</h2></div><div class="sc-body">
+<p style="color:var(--muted);margin-bottom:6px;">Marque o que combina com você de verdade, e não o que você gostaria que combinasse.</p><div class="checklist-wrap" id="cl-cen"><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Gosto de estar em cena ou de criar o que vai pra cena.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Topo expor corpo, voz e emoção diante de outras pessoas.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Gosto de ler peças e entender personagens.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Funciono bem em grupo, inclusive em ensaios longos.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Consigo ouvir crítica e tentar de novo.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Lido bem com não passar em um teste.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Me imagino juntando várias fontes de renda.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Gostaria de dar aula ou oficina de teatro.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Me interesso por teatro como ferramenta de transformação social.</div></div><div class="cl-item" onclick="toggle(this,'cl-cen')"><div class="cl-box"></div><div class="cl-text">Topo continuar treinando e estudando a vida toda.</div></div></div><div class="cl-score">Marcados: <span id="sc-cen">0 de 10</span></div><div class="cl-result" id="res-cen"><div class="sub">Guarde esse número. Ele não diz qual curso escolher, é só mais um dado pra levar pra próxima sessão.</div></div>
+</div></div>
+</div>
+<div class="panel soc" id="p-soc">
+<div class="sc"><div class="sc-head"><span class="sc-icon">📖</span><h2>O que são Ciências Sociais e Ciência Política?</h2></div><div class="sc-body">
+<p><strong>Ciências Sociais</strong> estuda como as sociedades funcionam, e reúne três áreas: Sociologia, Antropologia e Ciência Política. <strong>Ciência Política</strong> também existe como curso próprio em algumas universidades, com foco em poder, Estado, eleições, instituições e políticas públicas. Dura cerca de <strong>4 anos</strong>. Ciências Sociais tem bacharelado e licenciatura.</p><ul class="sl" style="margin-top:14px;"><li><strong>Base:</strong> teoria sociológica, antropológica e política. Muita leitura.</li><li><strong>Meio do curso:</strong> métodos de pesquisa, estatística, trabalho de campo, pensamento social brasileiro.</li><li><strong>Final:</strong> aprofundamento e monografia. Na licenciatura, disciplinas pedagógicas e estágio.</li></ul><div class="hbox">🏛️ <strong>Profissão regulamentada:</strong> a Lei 6.888/1980 regulamenta a profissão de sociólogo e inclui quem se forma em Ciências Sociais.</div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">💼</span><h2>O que dá pra fazer com essa formação?</h2></div><div class="sc-body">
+<ul class="sl"><li><strong>Pesquisa social e de opinião:</strong> institutos, consultorias e empresas.</li><li><strong>ONGs e projetos sociais:</strong> diagnóstico, coordenação de projetos e avaliação de impacto.</li><li><strong>Direitos humanos:</strong> pesquisa e advocacy, que é defender uma causa junto a quem decide.</li><li><strong>Políticas públicas:</strong> planejar e avaliar programas de governo.</li><li><strong>Assessoria política:</strong> parlamentares, partidos, entidades e campanhas.</li><li><strong>Relações governamentais:</strong> acompanhar leis e dialogar com o poder público.</li><li><strong>Dar aula:</strong> Sociologia no ensino médio (licenciatura) e universidade (pós).</li><li><strong>Escrever e analisar:</strong> relatórios, artigos e análise para imprensa.</li></ul>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🧠</span><h2>Que habilidades e interesses aparecem na rotina?</h2></div><div class="sc-body">
+<div class="tags"><span class="tag">Leitura</span><span class="tag">Escrita</span><span class="tag">Pensamento crítico</span><span class="tag">Escuta</span><span class="tag">Curiosidade por política</span><span class="tag">Noções de estatística</span><span class="tag">Argumentação</span><span class="tag">Trabalho em equipe</span><span class="tag">Respeito a visões diferentes</span></div><div class="hbox" style="margin-top:18px;"><span class="accent">Pergunta pra você:</span> diante de um problema social, você quer entender as causas, propor uma política ou estar no território com as pessoas?</div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">⚠️</span><h2>Desafios reais</h2></div><div class="sc-body">
+<div class="cbox"><strong>Os cargos raramente têm o nome do curso.</strong> As vagas aparecem como analista de projetos, pesquisador ou assessor.</div><div class="cbox"><strong>Tem número no caminho.</strong> Pesquisa pede estatística e leitura de dados.</div><div class="cbox"><strong>Projeto acaba.</strong> Em ONGs, consultorias e campanhas, muitos contratos têm prazo ligado ao financiamento.</div><div class="cbox"><strong>Academia pede pós.</strong> Mestrado e doutorado costumam ser necessários, e bolsa tem prazo.</div><div class="cbox"><strong>Política divide.</strong> Trabalhar com o tema exige lidar com discordância e com ataque.</div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🤖</span><h2>Como a tecnologia e a IA mudam a área?</h2></div><div class="sc-body">
+<div class="tech-grid"><div class="tech-card"><div class="tc-icon">📊</div><strong>Dados em massa</strong><p>Redes sociais e bases públicas ampliaram o que dá pra pesquisar.</p></div><div class="tech-card"><div class="tc-icon">🤖</div><strong>IA na pesquisa</strong><p>Ajuda a organizar textos e entrevistas. Perguntar bem e interpretar continua com você.</p></div><div class="tech-card"><div class="tc-icon">🕵️</div><strong>Desinformação</strong><p>Virou tema de trabalho em eleições e direitos.</p></div></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🇧🇷</span><h2>Mercado no Brasil</h2></div><div class="sc-body">
+<ul class="sl"><li><strong>Onde há trabalho:</strong> universidades, órgãos públicos, institutos de pesquisa, ONGs, consultorias, casas legislativas e escolas.</li><li><strong>Concursos:</strong> há vagas específicas para sociólogo e muitas abertas a qualquer graduação.</li><li><strong>Terceiro setor:</strong> é uma porta importante pra quem quer ação social, com contratação muitas vezes por projeto.</li><li><strong>Brasília e capitais:</strong> concentram assessoria, relações governamentais e organismos.</li></ul>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🎓</span><h2>Especializações: pra onde dá pra ir?</h2></div><div class="sc-body">
+<div class="tags"><span class="tag">Políticas públicas</span><span class="tag">Direitos humanos</span><span class="tag">Antropologia</span><span class="tag">Opinião pública e eleições</span><span class="tag">Gestão de projetos sociais</span><span class="tag">Relações governamentais</span><span class="tag">Ciência de dados aplicada</span><span class="tag">Ensino de Sociologia</span><span class="tag">Mestrado e doutorado</span></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">💰</span><h2>Quanto ganha?</h2></div><div class="sc-body">
+<div class="sal-grid"><div class="sal-card"><div class="sal-stage">Sociólogo (média)</div><div class="sal-range">R$ 6.581</div><div class="sal-note">Salário base com carteira assinada, média nacional.</div></div><div class="sal-card"><div class="sal-stage">Cientista político (média)</div><div class="sal-range">R$ 7.024</div><div class="sal-note">40 horas. A mediana é R$ 6.366.</div></div><div class="sal-card"><div class="sal-stage">Cientista político (faixa)</div><div class="sal-range">R$ 5,2k a 12,4k</div><div class="sal-note">Do piso ao teto registrados.</div></div></div><div class="hbox" style="margin-top:18px;"><strong>Atenção ao recorte:</strong> pouca gente é registrada com esses cargos (65 profissionais na amostra de cientista político). Não é salário de recém-formado, e quem entra como analista ou assistente pode começar abaixo disso.</div><p class="note">Fonte: <a href="https://www.salario.com.br/profissao/cientista-politico-cbo-251115/" target="_blank" rel="noopener">Portal Salário, dados do CAGED</a>, atualização de 03/12/2026.</p>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🎧</span><h2>Pra ouvir e assistir</h2></div><div class="sc-body">
+<div class="links-grid"><a href="https://www.youtube.com/watch?v=1_0t3ZikN9k" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🎙️</span><div class="lc-body"><strong>Podcast Segunda a Sexta: EP 43 · Tudo sobre o curso de Ciências Sociais</strong><span>Episódio de 34 minutos, publicado em 2024</span></div><span class="lc-arr">→</span></a><a href="https://guiadoestudante.abril.com.br/profissoes/ciencias-sociais/" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">📘</span><div class="lc-body"><strong>Guia de Profissões: Ciências Sociais</strong><span>Página do Guia do Estudante sobre o curso</span></div><span class="lc-arr">→</span></a></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">🔗</span><h2>Onde pesquisar?</h2></div><div class="sc-body">
+<div class="links-grid"><a href="https://sbsociologia.com.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">👥</span><div class="lc-body"><strong>Sociedade Brasileira de Sociologia</strong><span>Eventos, pesquisa e profissão</span></div><span class="lc-arr">→</span></a><a href="https://cienciapolitica.org.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🗳️</span><div class="lc-body"><strong>ABCP</strong><span>Associação Brasileira de Ciência Política</span></div><span class="lc-arr">→</span></a><a href="https://www.ipea.gov.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">📈</span><div class="lc-body"><strong>Ipea</strong><span>Pesquisas sobre políticas públicas</span></div><span class="lc-arr">→</span></a><a href="https://mapaosc.ipea.gov.br" class="lcard" target="_blank" rel="noopener"><span class="lc-icon">🤝</span><div class="lc-body"><strong>Mapa das Organizações da Sociedade Civil</strong><span>Encontre ONGs por área e cidade</span></div><span class="lc-arr">→</span></a></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">✅</span><h2>Checklist: Ciências Sociais / Ciência Política</h2></div><div class="sc-body">
+<p style="color:var(--muted);margin-bottom:6px;">Marque o que combina com você de verdade, e não o que você gostaria que combinasse.</p><div class="checklist-wrap" id="cl-soc"><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Quero entender por que existe desigualdade.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Acompanho política e tenho vontade de saber mais.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Gosto de ler textos densos.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Gosto de escrever pra explicar uma ideia.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Consigo ouvir quem pensa diferente de mim.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Topo conversar com pessoas e ir a campo pesquisar.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Não fujo de gráfico e estatística.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Me vejo em ONG ou projeto social.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Aceito que o cargo pode não ter o nome do meu curso.</div></div><div class="cl-item" onclick="toggle(this,'cl-soc')"><div class="cl-box"></div><div class="cl-text">Topo continuar estudando depois da graduação.</div></div></div><div class="cl-score">Marcados: <span id="sc-soc">0 de 10</span></div><div class="cl-result" id="res-soc"><div class="sub">Guarde esse número. Ele não diz qual curso escolher, é só mais um dado pra levar pra próxima sessão.</div></div>
+</div></div>
+</div>
+<div class="panel cmp" id="p-cmp">
+<div class="sc"><div class="sc-head"><span class="sc-icon">🔎</span><h2>Os quatro lado a lado</h2></div><div class="sc-body">
+<div class="comp-wrap"><table class="comp-table"><thead><tr><th>Dimensão</th><th class="h-ri">🌍 Relações Internacionais</th><th class="h-his">📜 História</th><th class="h-cen">🎭 Artes Cênicas</th><th class="h-soc">🗳️ Ciências Sociais / Política</th></tr></thead><tbody><tr><td>Pergunta central</td><td data-label="🌍 Relações Internacionais">Como países e organizações se relacionam?</td><td data-label="📜 História">Como chegamos até aqui?</td><td data-label="🎭 Artes Cênicas">Como contar e viver isso em cena?</td><td data-label="🗳️ Ciências Sociais / Política">Como a sociedade e o poder funcionam?</td></tr><tr><td>Dia a dia do curso</td><td data-label="🌍 Relações Internacionais">Leitura, idiomas, debate</td><td data-label="📜 História">Leitura, arquivo, escrita</td><td data-label="🎭 Artes Cênicas">Ensaio, corpo, montagem</td><td data-label="🗳️ Ciências Sociais / Política">Leitura, pesquisa de campo, dados</td></tr><tr><td>Licenciatura</td><td data-label="🌍 Relações Internacionais">Não é o habitual</td><td data-label="📜 História">Sim</td><td data-label="🎭 Artes Cênicas">Sim</td><td data-label="🗳️ Ciências Sociais / Política">Sim, em Ciências Sociais</td></tr><tr><td>Registro profissional</td><td data-label="🌍 Relações Internacionais">Não há conselho</td><td data-label="📜 História">Profissão regulamentada</td><td data-label="🎭 Artes Cênicas">DRT para artista</td><td data-label="🗳️ Ciências Sociais / Política">Sociólogo é regulamentado</td></tr><tr><td>Portas comuns</td><td data-label="🌍 Relações Internacionais">Comércio, relações governamentais, ONGs</td><td data-label="📜 História">Ensino, memória, patrimônio</td><td data-label="🎭 Artes Cênicas">Aula, espetáculo, projetos culturais</td><td data-label="🗳️ Ciências Sociais / Política">Pesquisa, políticas públicas, ONGs</td></tr></tbody></table></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">💼</span><h2>Vagas disponíveis hoje no mercado</h2></div><div class="sc-body">
+<p style="color:var(--muted);">Cargos reais explicados de um jeito simples. O botão abre o LinkedIn com o que estiver aberto hoje no Brasil. Alguns cargos pedem experiência ou licenciatura.</p><div class="vagas-grid"><div class="vaga-col"><div class="vaga-col-head ri">🌍 Relações Internacionais</div><div class="vaga-role"><strong>Analista de Relações Governamentais</strong><span>Acompanha leis e decisões e conversa com o poder público em nome de uma empresa ou entidade.</span></div><div class="vaga-role"><strong>Assistente de Projetos Internacionais</strong><span>Organiza prazos, documentos e contato com parceiros de outros países.</span></div><div class="vaga-role"><strong>Analista de Comércio Exterior</strong><span>Cuida da papelada e dos prazos de importação e exportação.</span></div><div class="vaga-spacer"></div><a class="vaga-btn ri" href="https://www.linkedin.com/jobs/search/?keywords=Rela%C3%A7%C3%B5es%20Internacionais&location=Brasil" target="_blank" rel="noopener">🔗 Ver vagas no LinkedIn</a></div><div class="vaga-col"><div class="vaga-col-head his">📜 História</div><div class="vaga-role"><strong>Professor de História</strong><span>Dá aula, prepara atividades e acompanha turmas.</span></div><div class="vaga-role"><strong>Pesquisador Histórico</strong><span>Procura documentos e informações pra livros, exposições e produções.</span></div><div class="vaga-role"><strong>Assistente de Acervo</strong><span>Organiza e cataloga documentos e objetos.</span></div><div class="vaga-spacer"></div><a class="vaga-btn his" href="https://www.linkedin.com/jobs/search/?keywords=Historiador&location=Brasil" target="_blank" rel="noopener">🔗 Ver vagas no LinkedIn</a></div><div class="vaga-col"><div class="vaga-col-head cen">🎭 Artes Cênicas</div><div class="vaga-role"><strong>Professor de Teatro</strong><span>Dá aula e oficina pra crianças, jovens ou adultos.</span></div><div class="vaga-role"><strong>Arte-educador</strong><span>Usa teatro e outras artes em ONGs e projetos sociais.</span></div><div class="vaga-role"><strong>Produtor Cultural</strong><span>Faz o projeto acontecer: orçamento, equipe, edital e divulgação.</span></div><div class="vaga-spacer"></div><a class="vaga-btn cen" href="https://www.linkedin.com/jobs/search/?keywords=Arte%20Educador&location=Brasil" target="_blank" rel="noopener">🔗 Ver vagas no LinkedIn</a></div><div class="vaga-col"><div class="vaga-col-head soc">🗳️ Ciências Sociais / Política</div><div class="vaga-role"><strong>Analista de Projetos Sociais</strong><span>Planeja e acompanha ações de uma ONG ou instituto.</span></div><div class="vaga-role"><strong>Pesquisador de Opinião</strong><span>Aplica entrevistas, analisa respostas e escreve relatório.</span></div><div class="vaga-role"><strong>Assessor Parlamentar</strong><span>Estuda projetos de lei, escreve textos e apoia um mandato.</span></div><div class="vaga-spacer"></div><a class="vaga-btn soc" href="https://www.linkedin.com/jobs/search/?keywords=Projetos%20Sociais&location=Brasil" target="_blank" rel="noopener">🔗 Ver vagas no LinkedIn</a></div></div>
+</div></div>
+</div>
+<div class="panel cmp" id="p-cri">
+<div class="sc"><div class="sc-head"><span class="sc-icon">🪞</span><h2>Seus critérios nos quatro cursos</h2></div><div class="sc-body">
+<p style="color:var(--muted);">Seus critérios, na ordem de prioridade que você definiu.</p><div class="crit-legend"><span><span class="dot g"></span>Muito presente</span><span><span class="dot y"></span>Presente em parte</span><span><span class="dot r"></span>Pouco presente</span></div><div class="comp-wrap"><table class="comp-table crit-table"><thead><tr><th>Critério</th><th class="h-ri">🌍 Relações Internacionais</th><th class="h-his">📜 História</th><th class="h-cen">🎭 Artes Cênicas</th><th class="h-soc">🗳️ Ciências Sociais / Política</th></tr></thead><tbody><tr><td>Satisfação e significado no que faço</td><td data-label="🌍 Relações Internacionais"><span class="dot y"></span>Pode vir de cooperação e causas globais. Depende da área que você seguir.</td><td data-label="📜 História"><span class="dot y"></span>Pode vir do ensino e do trabalho com memória. Depende da área.</td><td data-label="🎭 Artes Cênicas"><span class="dot y"></span>Pode vir da criação e do contato com o público. Depende do que te move na cena.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot y"></span>Pode vir de pesquisa e projetos com impacto. Depende da área.</td></tr><tr><td>Mais de uma fonte de renda</td><td data-label="🌍 Relações Internacionais"><span class="dot y"></span>Dá pra somar consultoria, aula de idiomas ou textos a um emprego, que costuma ser o centro.</td><td data-label="📜 História"><span class="dot g"></span>Aulas em mais de uma escola, consultoria, livros e projetos podem se combinar.</td><td data-label="🎭 Artes Cênicas"><span class="dot g"></span>Juntar aula, oficina, espetáculo e produção é comum na área.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot y"></span>Pesquisa por projeto, consultoria e aula podem se somar a um emprego.</td></tr><tr><td>Atuar em ações sociais</td><td data-label="🌍 Relações Internacionais"><span class="dot y"></span>Presente na cooperação e em ONGs. Menos em comércio e empresas.</td><td data-label="📜 História"><span class="dot y"></span>Presente em educação, memória e projetos comunitários.</td><td data-label="🎭 Artes Cênicas"><span class="dot y"></span>Presente no teatro comunitário e em projetos socioeducativos. Depende do caminho.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot g"></span>Projetos sociais e políticas públicas são campo direto.</td></tr><tr><td>Ambiente colaborativo</td><td data-label="🌍 Relações Internacionais"><span class="dot y"></span>Há trabalho em equipe, com muita leitura individual e seleções disputadas.</td><td data-label="📜 História"><span class="dot y"></span>Sala de aula e projetos são coletivos. Pesquisa é bastante solitária.</td><td data-label="🎭 Artes Cênicas"><span class="dot g"></span>Ensaio e montagem só acontecem em grupo.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot g"></span>Equipes de pesquisa e de projeto com várias formações.</td></tr><tr><td>Direitos humanos</td><td data-label="🌍 Relações Internacionais"><span class="dot g"></span>Tema do curso: organismos internacionais, refúgio, tratados.</td><td data-label="📜 História"><span class="dot y"></span>Aparece no estudo de lutas, violações e memória.</td><td data-label="🎭 Artes Cênicas"><span class="dot y"></span>Aparece como tema de peças e em projetos com grupos vulneráveis.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot g"></span>Tema frequente em teoria, pesquisa e atuação.</td></tr><tr><td>Política</td><td data-label="🌍 Relações Internacionais"><span class="dot g"></span>Política externa e poder entre países.</td><td data-label="📜 História"><span class="dot g"></span>Poder e conflitos atravessam o curso.</td><td data-label="🎭 Artes Cênicas"><span class="dot y"></span>Existe teatro político. Depende do repertório e do grupo.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot g"></span>É o centro da Ciência Política.</td></tr><tr><td>Escrever</td><td data-label="🌍 Relações Internacionais"><span class="dot g"></span>Análises, relatórios e artigos.</td><td data-label="📜 História"><span class="dot g"></span>Escrita o curso inteiro e na pesquisa.</td><td data-label="🎭 Artes Cênicas"><span class="dot y"></span>Presente em dramaturgia, roteiro e editais. A prática de cena ocupa mais tempo.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot g"></span>Relatórios, artigos e análises.</td></tr><tr><td>Teatro</td><td data-label="🌍 Relações Internacionais"><span class="dot r"></span>Fica fora do curso. Entra como atividade paralela.</td><td data-label="📜 História"><span class="dot r"></span>Pode ser tema de pesquisa em história do teatro. A prática fica por fora.</td><td data-label="🎭 Artes Cênicas"><span class="dot g"></span>É o objeto do curso.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot r"></span>Pode aparecer em estudos de cultura. A prática fica por fora.</td></tr><tr><td>Trabalhar em ONGs</td><td data-label="🌍 Relações Internacionais"><span class="dot g"></span>Cooperação internacional contrata nesse campo.</td><td data-label="📜 História"><span class="dot y"></span>Há espaço em memória, educação e direitos.</td><td data-label="🎭 Artes Cênicas"><span class="dot y"></span>Oficinas e arte-educação, muitas vezes por projeto.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot g"></span>Um dos campos mais ligados ao curso.</td></tr><tr><td>Estudar e me atualizar sempre</td><td data-label="🌍 Relações Internacionais"><span class="dot g"></span>O cenário mundial muda toda hora, e idiomas pedem prática.</td><td data-label="📜 História"><span class="dot g"></span>Pesquisa e pós mantêm o estudo constante.</td><td data-label="🎭 Artes Cênicas"><span class="dot g"></span>Treino de corpo e voz e novos repertórios.</td><td data-label="🗳️ Ciências Sociais / Política"><span class="dot g"></span>Contexto social, dados e métodos mudam sempre.</td></tr></tbody></table></div>
+</div></div>
+<div class="sc"><div class="sc-head"><span class="sc-icon">📊</span><h2>Ranking dos critérios</h2></div><div class="sc-body">
+<div class="crit-legend"><span><span class="dot g"></span>Verde = 2 pontos</span><span><span class="dot y"></span>Amarelo = 1 ponto</span><span><span class="dot r"></span>Vermelho = 0 ponto</span></div><div class="rank"><div class="rank-row"><div class="rank-top"><span class="rank-name">🥇 🗳️ Ciências Sociais / Política</span><span class="rank-score">16 de 20</span></div><div class="rank-bar"><div class="rank-fill soc" style="width:80%;">16</div></div></div><div class="rank-row"><div class="rank-top"><span class="rank-name">🥈 🌍 Relações Internacionais</span><span class="rank-score">14 de 20</span></div><div class="rank-bar"><div class="rank-fill ri" style="width:70%;">14</div></div></div><div class="rank-row"><div class="rank-top"><span class="rank-name">🥈 🎭 Artes Cênicas</span><span class="rank-score">14 de 20</span></div><div class="rank-bar"><div class="rank-fill cen" style="width:70%;">14</div></div></div><div class="rank-row"><div class="rank-top"><span class="rank-name"> 📜 História</span><span class="rank-score">13 de 20</span></div><div class="rank-bar"><div class="rank-fill his" style="width:65%;">13</div></div></div></div>
+</div></div>
+</div>
+<footer><span class="ft-accent">o caminho se faz caminhando</span><strong>Instituto Rumo</strong><p>Orientação profissional com base em informação real · institutorumo.com.br</p></footer>
+<script>
+  function toggle(el, listId) {
+    el.classList.toggle('checked');
+    el.querySelector('.cl-box').textContent = el.classList.contains('checked') ? '✓' : '';
+    updateScore(listId);
+  }
+
+  function updateScore(listId) {
+    const list    = document.getElementById(listId);
+    const total   = list.querySelectorAll('.cl-item').length;
+    const checked = list.querySelectorAll('.cl-item.checked').length;
+    const id      = listId.replace('cl-', '');
+    const resEl   = document.getElementById('res-' + id);
+    document.getElementById('sc-' + id).textContent = checked + ' de ' + total;
+    if (checked > 0) resEl.classList.add('show');
+    else resEl.classList.remove('show');
+  }
+
+  function show(code) {
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('p-' + code).classList.add('active');
+    document.querySelector('.tab-btn[data-c="' + code + '"]').classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>
